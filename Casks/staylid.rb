@@ -1,6 +1,6 @@
 cask "staylid" do
-  version "1.2.2"
-  sha256 "a8258545063fda1aa4b586470c16c1ec1838a6d3809fdf6c9320b45604e226ff"
+  version "1.2.3"
+  sha256 "974e6793ad5a9e236b6261b06fadf2a7f0c363c81f38fd758025e39caf761f90"
 
   url "https://github.com/H4Ha/StayLid/releases/download/v#{version}/StayLid_v#{version}.dmg"
   name "StayLid"
