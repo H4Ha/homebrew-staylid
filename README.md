@@ -5,7 +5,8 @@ Official Homebrew Cask tap for **[StayLid](https://github.com/H4Ha/StayLid)** â€
 ## Install StayLid
 
 ```bash
-brew install --cask h4ha/tap/staylid
+brew tap h4ha/tap
+brew install --cask staylid
 ```
 
 This installs both `StayLid.app` into `/Applications` and the `staylid` CLI binary into your Homebrew `bin` directory.
@@ -13,11 +14,11 @@ This installs both `StayLid.app` into `/Applications` and the `staylid` CLI bina
 ## Upgrade
 
 ```bash
-brew upgrade --cask h4ha/tap/staylid
+brew upgrade --cask staylid
 ```
 
 ## Uninstall
 
 ```bash
-brew uninstall --cask h4ha/tap/staylid
+brew uninstall --cask staylid
 ```
